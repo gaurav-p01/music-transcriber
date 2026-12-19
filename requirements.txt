@@ -1,0 +1,13 @@
+streamlit>=1.50
+plotly
+numpy
+pandas
+soundfile
+scipy
+pretty_midi
+librosa
+resampy
+mir_eval
+onnxruntime
+# basic-pitch is installed in a second step, see README (it must be installed with --no-deps):
+#   pip install --no-deps basic-pitch
